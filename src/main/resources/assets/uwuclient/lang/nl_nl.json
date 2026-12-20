@@ -1,0 +1,15 @@
+{
+	"key.category.uwuclient.main": "uwu client",
+	"key.uwuclient.menu": "uwu client-menu openen",
+	"key.uwuclient.showcase": "Renderer-showcase openen",
+	"key.uwuclient.mount_action": "uwu client Garage: gas geven / wheelie / bel",
+	"key.uwuclient.mount_horn": "uwu client Garage: claxon",
+	"key.uwuclient.mount_shift_up": "uwu client Garage: opschakelen",
+	"key.uwuclient.mount_shift_down": "uwu client Garage: terugschakelen",
+	"uwuclient.mount.board": "Instappen",
+	"uwuclient.mount.approach": "Kom dichterbij",
+	"uwuclient.showcase.title": "uwu client Renderer",
+	"subtitles.uwuclient.uwu": "UwU",
+	"uwuclient.spiderman.mask_distance": "Je masker ligt %s blokken verderop. Ga dichterbij om het op te pakken.",
+	"uwuclient.spiderman.mask_other_dimension": "Je masker ligt nog in de dimensie waar je het hebt gegooid."
+}

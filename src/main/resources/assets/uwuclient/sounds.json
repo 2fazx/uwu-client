@@ -1,0 +1,2200 @@
+{
+  "skins3d.uwu": {
+    "subtitle": "subtitles.uwuclient.uwu",
+    "sounds": [
+      {
+        "name": "uwuclient:skins3d/uwu",
+        "preload": true
+      }
+    ]
+  },
+  "ui.hover": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/hover",
+        "preload": true
+      }
+    ]
+  },
+  "ui.type": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/type",
+        "preload": true
+      }
+    ]
+  },
+  "ui.slider_tick": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/slider_tick",
+        "preload": true
+      }
+    ]
+  },
+  "ui.orbit_tick": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/orbit_tick",
+        "preload": true
+      }
+    ]
+  },
+  "ui.tab": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/tab",
+        "preload": true
+      }
+    ]
+  },
+  "ui.click": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/click",
+        "preload": true
+      }
+    ]
+  },
+  "ui.toggle_on": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/toggle_on",
+        "preload": true
+      }
+    ]
+  },
+  "ui.toggle_off": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/toggle_off",
+        "preload": true
+      }
+    ]
+  },
+  "ui.select": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/select",
+        "preload": true
+      }
+    ]
+  },
+  "ui.open": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/open",
+        "preload": true
+      }
+    ]
+  },
+  "ui.close": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/close",
+        "preload": true
+      }
+    ]
+  },
+  "ui.expand": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/expand",
+        "preload": true
+      }
+    ]
+  },
+  "ui.collapse": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/collapse",
+        "preload": true
+      }
+    ]
+  },
+  "ui.key_set": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/key_set",
+        "preload": true
+      }
+    ]
+  },
+  "ui.deny": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/deny",
+        "preload": true
+      }
+    ]
+  },
+  "ui.target_lock": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/target_lock",
+        "preload": true
+      }
+    ]
+  },
+  "ui.target_release": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/target_release",
+        "preload": true
+      }
+    ]
+  },
+  "ui.target_pop": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/target_pop",
+        "preload": true
+      }
+    ]
+  },
+  "ui.target_kill": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/target_kill",
+        "preload": true
+      }
+    ]
+  },
+  "world.afterglow": {
+    "sounds": [
+      {
+        "name": "uwuclient:world/afterglow",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_left": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_left_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:creamy_keys/mouse_left_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:creamy_keys/mouse_left_3",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_right": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_right_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:creamy_keys/mouse_right_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:creamy_keys/mouse_right_3",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_middle": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_middle",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.scroll_up": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/scroll_up",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.scroll_down": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/scroll_down",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_01": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/press_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_02": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/press_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_03": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/press_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_04": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/press_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_05": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/press_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_06": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/press_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_07": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/press_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_08": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/press_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_09": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/press_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_10": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/press_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_11": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/press_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_12": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/press_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_01": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/release_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_02": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/release_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_03": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/release_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_04": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/release_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_05": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/release_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_06": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/release_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_07": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/release_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_08": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/release_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_09": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/release_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_10": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/release_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_11": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/release_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_12": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/release_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_01": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/press_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_02": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/press_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_03": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/press_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_04": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/press_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_05": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/press_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_06": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/press_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_07": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/press_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_08": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/press_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_09": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/press_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_10": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/press_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_11": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/press_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_12": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/press_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_01": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/release_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_02": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/release_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_03": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/release_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_04": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/release_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_05": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/release_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_06": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/release_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_07": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/release_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_08": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/release_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_09": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/release_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_10": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/release_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_11": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/release_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_12": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/release_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_01": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/press_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_02": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/press_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_03": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/press_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_04": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/press_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_05": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/press_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_06": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/press_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_07": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/press_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_08": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/press_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_09": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/press_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_10": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/press_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_11": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/press_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_12": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/press_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_01": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/release_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_02": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/release_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_03": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/release_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_04": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/release_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_05": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/release_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_06": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/release_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_07": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/release_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_08": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/release_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_09": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/release_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_10": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/release_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_11": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/release_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_12": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/release_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_01": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/press_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_02": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/press_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_03": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/press_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_04": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/press_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_05": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/press_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_06": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/press_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_07": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/press_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_08": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/press_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_09": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/press_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_10": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/press_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_11": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/press_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_12": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/press_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_01": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/release_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_02": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/release_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_03": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/release_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_04": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/release_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_05": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/release_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_06": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/release_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_07": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/release_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_08": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/release_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_09": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/release_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_10": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/release_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_11": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/release_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_12": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/release_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_left_release": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_left_release",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:creamy_keys/mouse_left_release_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:creamy_keys/mouse_left_release_3",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_right_release": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_right_release",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:creamy_keys/mouse_right_release_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:creamy_keys/mouse_right_release_3",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_middle_release": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_middle_release",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_13": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/press_13",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_13": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/release_13",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_14": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/press_14",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_14": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/creamy/release_14",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_13": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/press_13",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_13": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/release_13",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_14": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/press_14",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_14": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/clacky/release_14",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_13": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/press_13",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_13": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/release_13",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_14": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/press_14",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_14": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/thocky/release_14",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_13": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/press_13",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_13": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/release_13",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_14": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/press_14",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_14": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/honey_creamy/release_14",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_left_1": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_left_1",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_left_release_1": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_left_release",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_left_2": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_left_2",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_left_release_2": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_left_release_2",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_left_3": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_left_3",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_left_release_3": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_left_release_3",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_right_1": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_right_1",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_right_release_1": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_right_release",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_right_2": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_right_2",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_right_release_2": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_right_release_2",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_right_3": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_right_3",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_right_release_3": {
+    "sounds": [
+      {
+        "name": "uwuclient:creamy_keys/mouse_right_release_3",
+        "preload": true
+      }
+    ]
+  },
+  "weather.fire": {
+    "sounds": [
+      {
+        "name": "uwuclient:weather/fire",
+        "preload": true
+      }
+    ]
+  },
+  "weather.rain": {
+    "sounds": [
+      {
+        "name": "uwuclient:weather/rain",
+        "preload": true
+      }
+    ]
+  },
+  "weather.snow": {
+    "sounds": [
+      {
+        "name": "uwuclient:weather/snow",
+        "preload": true
+      }
+    ]
+  },
+  "weather.wind": {
+    "sounds": [
+      {
+        "name": "uwuclient:weather/wind",
+        "preload": true
+      }
+    ]
+  },
+  "weather.thunder": {
+    "sounds": [
+      {
+        "name": "uwuclient:weather/thunder_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:weather/thunder_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:weather/thunder_3",
+        "preload": true
+      }
+    ]
+  },
+  "ui.vanish": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/vanish",
+        "preload": true
+      }
+    ]
+  },
+  "ui.staff_alert": {
+    "sounds": [
+      {
+        "name": "uwuclient:ui/staff_alert",
+        "preload": true
+      }
+    ]
+  },
+  "knife.swing": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/swing_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/swing_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/swing_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.hit": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/hit_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hit_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hit_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.crit": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/crit_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/crit_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/crit_3",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.bicycle_horn": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/bicycle_horn"
+      }
+    ]
+  },
+  "mounts.bicycle_idle": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/bicycle_idle",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.bicycle_pedal": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/bicycle_pedal",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.bicycle_pop": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/bicycle_pop"
+      }
+    ]
+  },
+  "mounts.bicycle_roll": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/bicycle_roll",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.bicycle_shift": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/bicycle_shift"
+      }
+    ]
+  },
+  "mounts.bicycle_start": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/bicycle_start",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.flat6_high": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/flat6_high",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.flat6_horn": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/flat6_horn"
+      }
+    ]
+  },
+  "mounts.flat6_idle": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/flat6_idle",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.flat6_low": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/flat6_low",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.flat6_pop": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/flat6_pop"
+      }
+    ]
+  },
+  "mounts.flat6_shift": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/flat6_shift"
+      }
+    ]
+  },
+  "mounts.flat6_start": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/flat6_start",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.flat6na_high": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/flat6na_high",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.flat6na_horn": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/flat6na_horn"
+      }
+    ]
+  },
+  "mounts.flat6na_idle": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/flat6na_idle",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.flat6na_low": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/flat6na_low",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.flat6na_pop": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/flat6na_pop"
+      }
+    ]
+  },
+  "mounts.flat6na_shift": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/flat6na_shift"
+      }
+    ]
+  },
+  "mounts.flat6na_start": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/flat6na_start",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.i6turbo_high": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/i6turbo_high",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.i6turbo_horn": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/i6turbo_horn"
+      }
+    ]
+  },
+  "mounts.i6turbo_idle": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/i6turbo_idle",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.i6turbo_low": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/i6turbo_low",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.i6turbo_pop": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/i6turbo_pop"
+      }
+    ]
+  },
+  "mounts.i6turbo_shift": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/i6turbo_shift"
+      }
+    ]
+  },
+  "mounts.i6turbo_start": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/i6turbo_start",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.inline4_high": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/inline4_high",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.inline4_horn": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/inline4_horn"
+      }
+    ]
+  },
+  "mounts.inline4_idle": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/inline4_idle",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.inline4_low": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/inline4_low",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.inline4_pop": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/inline4_pop"
+      }
+    ]
+  },
+  "mounts.inline4_shift": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/inline4_shift"
+      }
+    ]
+  },
+  "mounts.inline4_start": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/inline4_start",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.single_high": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/single_high",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.single_horn": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/single_horn"
+      }
+    ]
+  },
+  "mounts.single_idle": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/single_idle",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.single_low": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/single_low",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.single_pop": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/single_pop"
+      }
+    ]
+  },
+  "mounts.single_shift": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/single_shift"
+      }
+    ]
+  },
+  "mounts.single_start": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/single_start",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.straight8_high": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/straight8_high",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.straight8_horn": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/straight8_horn"
+      }
+    ]
+  },
+  "mounts.straight8_idle": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/straight8_idle",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.straight8_low": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/straight8_low",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.straight8_pop": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/straight8_pop"
+      }
+    ]
+  },
+  "mounts.straight8_shift": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/straight8_shift"
+      }
+    ]
+  },
+  "mounts.straight8_start": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/straight8_start",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.v12_high": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/v12_high",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.v12_horn": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/v12_horn"
+      }
+    ]
+  },
+  "mounts.v12_idle": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/v12_idle",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.v12_low": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/v12_low",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.v12_pop": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/v12_pop"
+      }
+    ]
+  },
+  "mounts.v12_shift": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/v12_shift"
+      }
+    ]
+  },
+  "mounts.v12_start": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/v12_start",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.v8turbo_high": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/v8turbo_high",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.v8turbo_horn": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/v8turbo_horn"
+      }
+    ]
+  },
+  "mounts.v8turbo_idle": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/v8turbo_idle",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.v8turbo_low": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/v8turbo_low",
+        "preload": true
+      }
+    ]
+  },
+  "mounts.v8turbo_pop": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/v8turbo_pop"
+      }
+    ]
+  },
+  "mounts.v8turbo_shift": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/v8turbo_shift"
+      }
+    ]
+  },
+  "mounts.v8turbo_start": {
+    "sounds": [
+      {
+        "name": "uwuclient:mounts/v8turbo_start",
+        "preload": true
+      }
+    ]
+  },
+  "knife.bfly_draw": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/bfly_draw_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/bfly_draw_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/bfly_draw_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.bfly_clack": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/bfly_clack_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/bfly_clack_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/bfly_clack_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.bfly_latch": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/bfly_latch_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/bfly_latch_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/bfly_latch_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.bfly_tick": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/bfly_tick_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/bfly_tick_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/bfly_tick_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.bfly_swing": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/bfly_swing_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/bfly_swing_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/bfly_swing_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.bfly_spin": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/bfly_spin_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/bfly_spin_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/bfly_spin_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.bfly_catch": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/bfly_catch_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/bfly_catch_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/bfly_catch_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.kar_draw": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/kar_draw_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/kar_draw_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/kar_draw_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.kar_spin": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/kar_spin_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/kar_spin_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/kar_spin_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.kar_catch": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/kar_catch_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/kar_catch_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/kar_catch_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.kar_tick": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/kar_tick_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/kar_tick_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/kar_tick_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.kar_ring": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/kar_ring_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/kar_ring_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/kar_ring_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.kar_toss": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/kar_toss_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/kar_toss_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/kar_toss_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.hunt_draw": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/hunt_draw_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_draw_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_draw_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.hunt_swing": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/hunt_swing_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_swing_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_swing_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.hunt_lock": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/hunt_lock_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_lock_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_lock_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.hunt_unlock": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/hunt_unlock_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_unlock_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_unlock_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.hunt_close": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/hunt_close_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_close_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_close_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.hunt_tick": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/hunt_tick_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_tick_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_tick_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.hunt_slide": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/hunt_slide_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_slide_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_slide_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.hunt_catch": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/hunt_catch_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_catch_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_catch_3",
+        "preload": true
+      }
+    ]
+  },
+  "knife.hunt_toss": {
+    "sounds": [
+      {
+        "name": "uwuclient:knife/hunt_toss_1",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_toss_2",
+        "preload": true
+      },
+      {
+        "name": "uwuclient:knife/hunt_toss_3",
+        "preload": true
+      }
+    ]
+  }
+}

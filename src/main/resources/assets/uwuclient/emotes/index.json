@@ -1,0 +1,481 @@
+{
+ "groups": [
+  {
+   "id": "minecraft",
+   "name": "Minecraft",
+   "icon": "pickaxe"
+  },
+  {
+   "id": "larp",
+   "name": "LARP",
+   "icon": "gem"
+  },
+  {
+   "id": "actions",
+   "name": "Gestures",
+   "icon": "hand"
+  },
+  {
+   "id": "two_person",
+   "name": "2 person",
+   "icon": "users"
+  }
+ ],
+ "emotes": [
+  {
+   "id": "pickaxe_pulse",
+   "name": "Pickaxe Pulse",
+   "group": "minecraft",
+   "seconds": 4.8,
+   "bpm": 100.0,
+   "loop": true,
+   "prop": "pickaxe",
+   "still": 1.2
+  },
+  {
+   "id": "diamond_dazzle",
+   "name": "Diamond Dazzle",
+   "group": "minecraft",
+   "seconds": 4.0,
+   "bpm": 120.0,
+   "loop": false,
+   "prop": "diamond",
+   "still": 2.0
+  },
+  {
+   "id": "anvil_drop",
+   "name": "Anvil Drop",
+   "group": "minecraft",
+   "seconds": 4.4444,
+   "bpm": 108.0,
+   "loop": false,
+   "still": 1.667
+  },
+  {
+   "id": "hydraulic_hop",
+   "name": "Hydraulic Hop",
+   "group": "larp",
+   "seconds": 3.6923,
+   "bpm": 130.0,
+   "loop": true,
+   "prop": "car",
+   "still": 1.154,
+   "far": 1.7
+  },
+  {
+   "id": "coin_constellation",
+   "name": "Coin Constellation",
+   "group": "larp",
+   "seconds": 3.3333,
+   "bpm": 144.0,
+   "loop": true,
+   "prop": "coins",
+   "still": 0.833
+  },
+  {
+   "id": "lucky_catch",
+   "name": "Lucky Catch",
+   "group": "larp",
+   "seconds": 4.0,
+   "bpm": 120.0,
+   "loop": false,
+   "prop": "coin",
+   "still": 1.5
+  },
+  {
+   "id": "cash_confetti",
+   "name": "Cash Confetti",
+   "group": "larp",
+   "seconds": 3.4286,
+   "bpm": 140.0,
+   "loop": true,
+   "prop": "rain",
+   "still": 0.857
+  },
+  {
+   "id": "golden_hour",
+   "name": "Golden Hour",
+   "group": "larp",
+   "seconds": 4.2857,
+   "bpm": 112.0,
+   "loop": false,
+   "prop": "watch",
+   "still": 2.143
+  },
+  {
+   "id": "green_candle",
+   "name": "Green Candle",
+   "group": "larp",
+   "seconds": 3.75,
+   "bpm": 128.0,
+   "loop": true,
+   "prop": "laptop",
+   "still": 0.938
+  },
+  {
+   "id": "midnight_convoy",
+   "name": "Midnight Convoy",
+   "group": "larp",
+   "seconds": 3.3333,
+   "bpm": 144.0,
+   "loop": true,
+   "prop": "car",
+   "still": 1.042,
+   "far": 1.7
+  },
+  {
+   "id": "iced_out",
+   "name": "Iced Out",
+   "group": "larp",
+   "seconds": 8.9594,
+   "bpm": 107.15,
+   "loop": true,
+   "prop": "larp_watch",
+   "still": 6.72,
+   "far": 1,
+   "song": "SWAG LIKE ITS 2014 · SKULLFACE",
+   "songSeconds": 104.39692,
+   "songPhase": 3.62881,
+   "spotify": {
+    "title": "SWAG LIKE ITS 2014",
+    "artist": "SKULLFACE",
+    "id": "3QmGMdPJuu6vABZsmeNoUG"
+   }
+  },
+  {
+   "id": "curbside_flex",
+   "name": "Curbside Flex",
+   "group": "larp",
+   "seconds": 9.6,
+   "bpm": 75.0,
+   "loop": true,
+   "prop": "larp_car",
+   "still": 2.0,
+   "far": 1.7,
+   "song": "Type A N***a · Nino Breeze, Rick Ross, Moneybagg Yo",
+   "songSeconds": 246.4566,
+   "songPhase": 3.985,
+   "spotify": {
+    "title": "Type A N***a",
+    "artist": "Nino Breeze, Rick Ross, Moneybagg Yo",
+    "id": "2E5JwQRxlWVKs7OjRbMyFQ"
+   }
+  },
+  {
+   "id": "blue_bands",
+   "name": "Blue Bands",
+   "group": "larp",
+   "seconds": 6.8571,
+   "bpm": 140.0,
+   "loop": true,
+   "prop": "larp_cash",
+   "still": 4.071,
+   "far": 1.04,
+   "walkable": true,
+   "song": "Blue Bands · Weiland",
+   "songSeconds": 159.84617,
+   "songPhase": 3.87871,
+   "spotify": {
+    "title": "Blue Bands",
+    "artist": "Weiland",
+    "id": "2wl8U2jlhgrr6VgONXOKyA"
+   }
+  },
+  {
+   "id": "cold_wallet",
+   "name": "Cold Wallet",
+   "group": "larp",
+   "seconds": 7.0588,
+   "bpm": 136.0,
+   "loop": true,
+   "prop": "larp_bitcoin",
+   "still": 4.412,
+   "far": 1.06,
+   "song": "VYZEE (UP UP UP, WE CAN GO LOCO) · GO LOCO",
+   "songSeconds": 177.02893,
+   "songPhase": 6.91412,
+   "spotify": {
+    "title": "VYZEE (UP UP UP, WE CAN GO LOCO)",
+    "artist": "GO LOCO",
+    "id": "4rNCvZBSq4ER38uEpJOr3o"
+   }
+  },
+  {
+   "id": "market_close",
+   "name": "Market Close",
+   "group": "larp",
+   "seconds": 8.8834,
+   "bpm": 81.05,
+   "loop": true,
+   "prop": "larp_laptop",
+   "still": 5.182,
+   "far": 1.06,
+   "song": "Stay Schemin · Rick Ross, French Montana, Drake",
+   "songSeconds": 268.28336,
+   "songPhase": 2.82981,
+   "spotify": {
+    "title": "Stay Schemin",
+    "artist": "Rick Ross, French Montana, Drake",
+    "id": "0nq6sfr8z1R5KJ4XUk396e"
+   }
+  },
+  {
+   "id": "high_roller",
+   "name": "High Roller",
+   "group": "larp",
+   "seconds": 7.4227,
+   "bpm": 97.0,
+   "loop": true,
+   "prop": "larp_dice",
+   "still": 4.948,
+   "far": 1.2,
+   "song": "Queen St · twentythree",
+   "songSeconds": 128.63855,
+   "songPhase": 2.55268,
+   "spotify": {
+    "title": "Queen St",
+    "artist": "twentythree",
+    "id": "6o86CKQQc85ql8pMHrvJpo"
+   }
+  },
+  {
+   "id": "red_carpet",
+   "name": "Red Carpet",
+   "group": "larp",
+   "seconds": 9.7019,
+   "bpm": 98.95,
+   "loop": true,
+   "prop": "camera",
+   "still": 1.213,
+   "far": 1.04,
+   "walkable": true,
+   "song": "Movie · twentythree",
+   "songSeconds": 116.40163,
+   "songPhase": 8.79148
+  },
+  {
+   "id": "tunnel_vision",
+   "name": "Tunnel Vision",
+   "group": "larp",
+   "seconds": 9.8411,
+   "bpm": 97.55,
+   "loop": true,
+   "prop": "flashlight",
+   "still": 2.46,
+   "far": 1.1,
+   "song": "addiction · LONOWN",
+   "songSeconds": 209.07247,
+   "songPhase": 0.57132
+  },
+  {
+   "id": "starlight_strut",
+   "name": "Starlight Strut",
+   "group": "larp",
+   "seconds": 10.4803,
+   "bpm": 91.6,
+   "loop": true,
+   "prop": "star_pendant",
+   "still": 3.93,
+   "far": 1.04,
+   "walkable": true,
+   "song": "starly - Slowed · LONOWN, riserayss",
+   "songSeconds": 173.0351,
+   "songPhase": 6.5217
+  },
+  {
+   "id": "unbothered",
+   "name": "Unbothered",
+   "group": "larp",
+   "seconds": 10.9153,
+   "bpm": 87.95,
+   "loop": true,
+   "prop": "chain",
+   "still": 4.775,
+   "far": 1.04,
+   "walkable": true,
+   "song": "worry - Slowed · LONOWN, riserayss",
+   "songSeconds": 202.01361,
+   "songPhase": 1.29429,
+   "spotify": {
+    "title": "worry - Slowed",
+    "artist": "LONOWN, riserayss",
+    "id": "18j6GCxt5aFKbYqdvksL7N"
+   }
+  },
+  {
+   "id": "after_hours",
+   "name": "After Hours",
+   "group": "larp",
+   "seconds": 10.7805,
+   "bpm": 89.05,
+   "loop": true,
+   "prop": "tumbler",
+   "still": 4.043,
+   "far": 1.04,
+   "walkable": true,
+   "song": "washed out? · luhdelf",
+   "songSeconds": 173.77814,
+   "songPhase": 2.65546
+  },
+  {
+   "id": "run_it_back",
+   "name": "Run It Back",
+   "group": "larp",
+   "seconds": 9.8969,
+   "bpm": 97.0,
+   "loop": true,
+   "prop": "tape_player",
+   "still": 7.423,
+   "far": 1.12,
+   "song": "Not Again · prodbyCyn",
+   "songSeconds": 133.74694,
+   "songPhase": 7.31772,
+   "spotify": {
+    "title": "Not Again",
+    "artist": "prodbyCyn",
+    "id": "5ENvViyjBpQDJ0i3AuvWEI"
+   }
+  },
+  {
+   "id": "ride_or_die",
+   "name": "Ride or Die",
+   "group": "larp",
+   "seconds": 7.5,
+   "bpm": 128.0,
+   "loop": true,
+   "prop": "car_key",
+   "still": 4.688,
+   "far": 1.04,
+   "walkable": true,
+   "song": "Never Leave U · Sonny Kane",
+   "songSeconds": 221.84345,
+   "songPhase": 3.68
+  },
+  {
+   "id": "roll_credits",
+   "name": "Roll Credits",
+   "group": "actions",
+   "seconds": 4.3636,
+   "bpm": 110.0,
+   "loop": false,
+   "still": 0.545
+  },
+  {
+   "id": "caught_on_cam",
+   "name": "Caught on Cam",
+   "group": "actions",
+   "seconds": 4.0,
+   "bpm": 120.0,
+   "loop": false,
+   "still": 0.5
+  },
+  {
+   "id": "slow_clap",
+   "name": "Slow Clap",
+   "group": "actions",
+   "seconds": 5.3333,
+   "bpm": 90.0,
+   "loop": false,
+   "still": 1.333
+  },
+  {
+   "id": "victory_pop",
+   "name": "Victory Pop",
+   "group": "actions",
+   "seconds": 3.6923,
+   "bpm": 130.0,
+   "loop": false,
+   "still": 0.923
+  },
+  {
+   "id": "mic_check",
+   "name": "Mic Check",
+   "group": "actions",
+   "seconds": 4.1379,
+   "bpm": 116.0,
+   "loop": false,
+   "still": 0.517
+  },
+  {
+   "id": "little_bow",
+   "name": "Little Bow",
+   "group": "actions",
+   "seconds": 5.0,
+   "bpm": 96.0,
+   "loop": false,
+   "still": 1.875
+  },
+  {
+   "id": "take_a_seat",
+   "name": "Take a Seat",
+   "group": "actions",
+   "seconds": 5.7143,
+   "bpm": 84.0,
+   "loop": true,
+   "still": 1.429
+  },
+  {
+   "id": "jackpot",
+   "name": "Jackpot",
+   "group": "actions",
+   "seconds": 3.6364,
+   "bpm": 132.0,
+   "loop": false,
+   "still": 1.818
+  },
+  {
+   "id": "duo_dance",
+   "name": "Duo Dance",
+   "group": "two_person",
+   "seconds": 15.0,
+   "loop": false,
+   "still": 12.4,
+   "far": 1.35,
+   "duet": true,
+   "partnerSkin": "duo_dance_partner",
+   "partnerOffset": -1.25
+  },
+  {
+   "id": "cat_paws",
+   "name": "Cat Paws",
+   "group": "actions",
+   "seconds": 11.166666666666666,
+   "loop": false,
+   "prop": "cat_paws",
+   "still": 5.2
+  },
+  {
+   "id": "switch_up",
+   "name": "Switch Up",
+   "group": "two_person",
+   "seconds": 12.5,
+   "loop": false,
+   "still": 10.25,
+   "far": 1.42,
+   "duet": true,
+   "partnerSkin": "switch_up_partner"
+  },
+  {
+   "id": "switch_step",
+   "name": "Switch Step",
+   "group": "two_person",
+   "seconds": 15.024,
+   "loop": false,
+   "still": 2.43,
+   "far": 1.6,
+   "duet": true,
+   "partnerSkin": "switch_step_partner"
+  },
+  {
+   "id": "side_by_side",
+   "name": "Side by Side",
+   "group": "two_person",
+   "seconds": 15.0,
+   "loop": false,
+   "still": 8.3,
+   "far": 1.45,
+   "duet": true,
+   "partnerSkin": "side_by_side_partner"
+  }
+ ]
+}

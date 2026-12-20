@@ -1,0 +1,30 @@
+# gradle / build output
+.gradle/
+build/
+out/
+classes/
+bin/
+run/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+*.launch
+
+# logs / dumps
+*.log
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+*.class
+
+# OS
+.DS_Store
+Thumbs.db

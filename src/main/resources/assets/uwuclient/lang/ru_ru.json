@@ -1,0 +1,15 @@
+{
+	"key.category.uwuclient.main": "uwu client",
+	"key.uwuclient.menu": "Открыть меню uwu client",
+	"key.uwuclient.showcase": "Открыть витрину рендерера",
+	"key.uwuclient.mount_action": "Гараж uwu client: газ / вилли / звонок",
+	"key.uwuclient.mount_horn": "Гараж uwu client: гудок",
+	"key.uwuclient.mount_shift_up": "Гараж uwu client: передача вверх",
+	"key.uwuclient.mount_shift_down": "Гараж uwu client: передача вниз",
+	"uwuclient.mount.board": "Сесть",
+	"uwuclient.mount.approach": "Подойдите ближе",
+	"uwuclient.showcase.title": "Рендерер uwu client",
+	"subtitles.uwuclient.uwu": "UwU",
+	"uwuclient.spiderman.mask_distance": "Ваша маска в %s блоках. Подойдите ближе, чтобы подобрать её.",
+	"uwuclient.spiderman.mask_other_dimension": "Маска осталась в том измерении, где вы её бросили."
+}

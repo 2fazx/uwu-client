@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "uwuclient_loader",
+  "version": "${version}",
+  "name": "uwu client",
+  "description": "cracked by 2fazx",
+  "authors": [
+    "2fazx"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "preLaunch": [
+      "net.uwuclient.offline.OfflineNetwork",
+      "dev.uwuclient.loader.fabric.W0"
+    ],
+    "client": [
+      "dev.uwuclient.qo"
+    ],
+    "voicechat": [
+      "dev.uwuclient.qe.l"
+    ]
+  },
+  "mixins": [
+    "uwuclient.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "~1.21.11",
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "java": ">=21"
+  },
+  "breaks": {
+    "uwuclient": "*",
+    "optifab": "*",
+    "vespera": "*"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/fabric-api-0.141.6+1.21.11.jar"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+LARP emote props
+
+These six models originated on Sketchfab. They were normalized in scale and converted to game meshes with base-color textures.
+The floor plane from Luxury Saloon Car was omitted.
+A fictional candlestick chart was added to the laptop display.
+
+Iced Out — WristWatch by reizibarrientos
+https://sketchfab.com/3d-models/wristwatch-9cb2740672824b07a96852abd7359e7c
+
+Curbside Flex — Luxury Saloon Car by Beinaja
+https://sketchfab.com/3d-models/luxury-saloon-car-5e55df0a0aa3497fab554089525a4c03
+
+Blue Bands — Cash bundle by Dekrayzis
+https://sketchfab.com/3d-models/cash-bundle-19c1558f1bbb403b943f338a9a70da89
+
+Cold Wallet — Bitcoin BTC Gold | Lowpoly by Jarcelo Design
+https://sketchfab.com/3d-models/bitcoin-btc-gold-lowpoly-c9594cdda8974ef2a1eb48275c2493aa
+
+Market Close — Laptop by codyseibert
+https://sketchfab.com/3d-models/laptop-9a960986f0cc49f99a0afdfb486ec859
+
+High Roller — Dice d6 low-poly PBR by Armor and Rum
+https://sketchfab.com/3d-models/dice-d6-low-poly-pbr-7c7c839a76c44f36be942b1c87b040d7
+
+All six models are licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,15 @@
+{
+	"key.category.uwuclient.main": "uwu client",
+	"key.uwuclient.menu": "Open uwu client menu",
+	"key.uwuclient.showcase": "Open renderer showcase",
+	"key.uwuclient.mount_action": "uwu client Garage: rev / wheelie / bell",
+	"key.uwuclient.mount_horn": "uwu client Garage: horn",
+	"key.uwuclient.mount_shift_up": "uwu client Garage: shift up",
+	"key.uwuclient.mount_shift_down": "uwu client Garage: shift down",
+	"uwuclient.mount.board": "Board",
+	"uwuclient.mount.approach": "Come closer",
+	"uwuclient.showcase.title": "uwu client Renderer",
+	"subtitles.uwuclient.uwu": "UwU",
+	"uwuclient.spiderman.mask_distance": "Your mask is %s blocks away. Go closer to pick it up.",
+	"uwuclient.spiderman.mask_other_dimension": "Your mask is still in the dimension where you threw it."
+}

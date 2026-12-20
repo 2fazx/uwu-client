@@ -1,0 +1,44 @@
+{
+ "origin": "https://uwuclient.com",
+ "packagePublicKey": "MCowBQYDK2VwAyEAaSa7mhfK0poPuRX55FNncSNpmD+kOVbsnd8HzrcuAts=",
+ "grantPublicKey": "MCowBQYDK2VwAyEA3JMl/DvT/3jdkGB9aUnde1suyLdrUspWdQs3dv2ay6A=",
+ "edition": "full",
+ "modules": [
+  {
+   "id": "winter",
+   "build": "full-christmas-20261215-c"
+  },
+  {
+   "id": "client",
+   "build": "full-christmas-20261215-c"
+  },
+  {
+   "id": "duels",
+   "build": "full-christmas-20261215-c"
+  }
+ ],
+ "runtime": {
+  "format": 1,
+  "id": "uwuclient-secure-20261114",
+  "libraries": {
+   "net.jpountz.lz4.LZ4Factory": "58c8e0b813960d2a248e050c353baea73139b48a2ffc55382d42c69707e17325",
+   "com.google.common.collect.ImmutableList": "b530942257fb935f8b2cfaa5f8eb5bd59c555fd8e8d01b8ce98912e077ea606c",
+   "io.netty.buffer.ByteBuf": "794136fc6be78e44a286c2b1420a182e135c6d06eb8c397030c1551ee50acccd",
+   "io.netty.handler.codec.ByteToMessageDecoder": "5a66da26b86d7eecedd9e0d8fe0e22ef1733bbf873e476cb9b860afbed22210c",
+   "io.netty.handler.codec.compression.ZlibDecoder": "7ebae4ac80c01e2d279d0e50d377bcdaf0cf8f2f65797e0578afc810a66ab57d",
+   "io.netty.handler.codec.http.HttpObjectDecoder": "d08b0d473c48c61ebb2bc4d145111fa1777832aee4d2be1024891e904e36eaf5",
+   "io.netty.util.Version": "5807fef7eb619bc0a5d1c0e6c83199ea9bca8503203a3eb73cfdccec2d215743",
+   "io.netty.handler.ssl.SslHandler": "211dbbba074298046b37f841ad9ca89ed91968f6b9e97400c99ab4e6177b1f96",
+   "io.netty.resolver.AddressResolver": "cb7a6027e4f366fb28dcea7e1f7088ca16bd23c2cc38e8ddfdac77a77bd144dc",
+   "io.netty.channel.epoll.Epoll": "814438f990be4eddb997f4bee67617e19bab8554d9ee2c7bd8c9c8adb970bf69",
+   "io.netty.channel.kqueue.KQueue": "62be6151dfb8a76a3902e2f0b7ce410482e91015e8ecdc89ee9e0944c30cf6eb",
+   "io.netty.channel.unix.Unix": "6f600d5cbd3ce39e50680de66b00d7e6a9652dac7d08a5b022101d717cb7fb52",
+   "io.netty.channel.Channel": "ff4f1f8158c714c1b485ef10cf2456fbd3c1b2930256b70287aeb7dc3ad94783",
+   "org.apache.logging.log4j.LogManager": "64777f73ea0b3104c04eb82befbdccc30a425a19e83ad06cb2f93aa303511863",
+   "org.apache.logging.log4j.core.LoggerContext": "050c4f85deb48b055e9c041ac39043fbb79ce477841a11a1eb2969c86c6a0072",
+   "org.apache.logging.slf4j.Log4jLoggerFactory": "8cab16dd6fc4c8f14c1c473022cb217512f2bbb2d59a70f8ec90a268d64d8831"
+  }
+ },
+ "moduleProtocol": 2,
+ "nativeModuleCustody": true
+}
